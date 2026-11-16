@@ -229,6 +229,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Eaglez Group",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 620000.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "eaglez",
+    "pipedrive_org_id": 77751,
+    "pipedrive_org_name": "Eaglez Group",
+    "pipedrive_owner": "Lily Bedford",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77751",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 57,
+    "state": null,
+    "total_exposure_aud": 620000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Archiclad Pty Ltd",
@@ -419,6 +457,44 @@
     "score": 54,
     "state": null,
     "total_exposure_aud": 299431.42,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Nick Auditore Represents Pty Ltd",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 190909.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "nick auditore represents",
+    "pipedrive_org_id": 2858,
+    "pipedrive_org_name": "NICK AUDITORE REPRESENTS PTY LTD",
+    "pipedrive_owner": "Arron Reed",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/2858",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 52,
+    "state": null,
+    "total_exposure_aud": 190909.0,
     "website": null
   },
   {
@@ -714,10 +790,10 @@
       }
     ],
     "name_key": "betta buy bakers",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
+    "pipedrive_org_id": 77675,
+    "pipedrive_org_name": "Betta Buy Bakers Pty Ltd",
+    "pipedrive_owner": "Olivia Timothy",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77675",
     "policylist_match": null,
     "qualified": true,
     "score": 50,
@@ -1075,6 +1151,44 @@
     "score": 47,
     "state": null,
     "total_exposure_aud": 58299.49,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "LK Entertainment",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 57134.87,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "lk entertainment",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 47,
+    "state": null,
+    "total_exposure_aud": 57134.87,
     "website": null
   },
   {
@@ -1503,6 +1617,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Scentre Group (Westfield)",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 38686.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "scentre westfield",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 45,
+    "state": null,
+    "total_exposure_aud": 38686.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Melcome Engineering Consulting",
@@ -1638,7 +1790,7 @@
     "name_key": "crimsafe security systems",
     "pipedrive_org_id": 21064,
     "pipedrive_org_name": "Crimsafe Security Systems Pty Ltd",
-    "pipedrive_owner": "Library",
+    "pipedrive_owner": "Nathaniel Smith",
     "pipedrive_url": "https://nci.pipedrive.com/organization/21064",
     "policylist_match": null,
     "qualified": true,
@@ -2368,10 +2520,10 @@
       }
     ],
     "name_key": "cadell food service",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
+    "pipedrive_org_id": 77676,
+    "pipedrive_org_name": "Cadell Food Service",
+    "pipedrive_owner": "Lily Bedford",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77676",
     "policylist_match": null,
     "qualified": true,
     "score": 42,
@@ -2902,7 +3054,7 @@
     "name_key": "mansell premix",
     "pipedrive_org_id": 20891,
     "pipedrive_org_name": "Mansell Premix Pty Ltd",
-    "pipedrive_owner": "Library",
+    "pipedrive_owner": "Nathaniel Smith",
     "pipedrive_url": "https://nci.pipedrive.com/organization/20891",
     "policylist_match": null,
     "qualified": true,
@@ -3090,10 +3242,10 @@
       }
     ],
     "name_key": "stean nicholls",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
+    "pipedrive_org_id": 77677,
+    "pipedrive_org_name": "Stean Nicholls Pty Ltd",
+    "pipedrive_owner": "joonky.nah@nci.com.au",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77677",
     "policylist_match": null,
     "qualified": true,
     "score": 40,
@@ -3327,6 +3479,44 @@
     "score": 39,
     "state": null,
     "total_exposure_aud": 9458.17,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Crocs Australia",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 9324.54,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "crocs",
+    "pipedrive_org_id": 25195,
+    "pipedrive_org_name": "Crocs Australia Pty Ltd",
+    "pipedrive_owner": "Arron Reed",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/25195",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 39,
+    "state": null,
+    "total_exposure_aud": 9324.54,
     "website": null
   },
   {
@@ -3898,6 +4088,44 @@
       }
     ],
     "name_key": "exflo hospitality supplies",
+    "pipedrive_org_id": 77678,
+    "pipedrive_org_name": "Exflo Hospitality Supplies",
+    "pipedrive_owner": "joonky.nah@nci.com.au",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77678",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 38,
+    "state": null,
+    "total_exposure_aud": 6664.23,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Kount Inc",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 6620.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "kount",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -3906,7 +4134,7 @@
     "qualified": true,
     "score": 38,
     "state": null,
-    "total_exposure_aud": 6664.23,
+    "total_exposure_aud": 6620.0,
     "website": null
   },
   {
@@ -4107,6 +4335,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Megantic",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 5450.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "megantic",
+    "pipedrive_org_id": 70668,
+    "pipedrive_org_name": "Megantic",
+    "pipedrive_owner": "Lily Bedford",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/70668",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 37,
+    "state": null,
+    "total_exposure_aud": 5450.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Netspan",
@@ -4202,10 +4468,10 @@
       }
     ],
     "name_key": "universal fluid power",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
+    "pipedrive_org_id": 77917,
+    "pipedrive_org_name": "Universal Fluid Power Pty Ltd",
+    "pipedrive_owner": "Nathaniel Smith",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77917",
     "policylist_match": null,
     "qualified": true,
     "score": 37,
@@ -4387,7 +4653,7 @@
     "name_key": "jaybro",
     "pipedrive_org_id": 3436,
     "pipedrive_org_name": "JAYBRO GROUP PTY LTD.",
-    "pipedrive_owner": "joonky.nah@nci.com.au",
+    "pipedrive_owner": "John Bolwell",
     "pipedrive_url": "https://nci.pipedrive.com/organization/3436",
     "policylist_match": null,
     "qualified": true,
@@ -5297,10 +5563,10 @@
       }
     ],
     "name_key": "actron engineering",
-    "pipedrive_org_id": 34773,
-    "pipedrive_org_name": "ACTRON ENGINEERING PTY LTD",
+    "pipedrive_org_id": 77738,
+    "pipedrive_org_name": "Actron Engineering Pty Ltd",
     "pipedrive_owner": "joonky.nah@nci.com.au",
-    "pipedrive_url": "https://nci.pipedrive.com/organization/34773",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77738",
     "policylist_match": null,
     "qualified": true,
     "score": 0,
@@ -6021,7 +6287,7 @@
     "name_key": "tradelink",
     "pipedrive_org_id": 16350,
     "pipedrive_org_name": "Tradelink Pty Limited",
-    "pipedrive_owner": "Library",
+    "pipedrive_owner": "Nathaniel Smith",
     "pipedrive_url": "https://nci.pipedrive.com/organization/16350",
     "policylist_match": null,
     "qualified": true,
@@ -6437,6 +6703,44 @@
       }
     ],
     "name_key": "thinkex",
+    "pipedrive_org_id": 77883,
+    "pipedrive_org_name": "Thinkex Holdings Pty Ltd",
+    "pipedrive_owner": "joonky.nah@nci.com.au",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/77883",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Building/Construction"
+    ],
+    "display_name": "Peninsula",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "peninsula",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -6468,7 +6772,7 @@
     "display_name": "Australian Taxation Office (Insolvencies)",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 41,
+    "matter_count": 44,
     "matters": [
       {
         "amount_aud": 223694.0,
@@ -6879,6 +7183,36 @@
         "matter_id": "371ddfdb001601a9",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 520331.84,
+        "amount_known": true,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 101732.17,
+        "amount_known": true,
+        "debtor_company": "Nordik Living Pty Ltd",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "316180d2f16912c6",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 105219.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "australian taxation office insolvencies",
@@ -6890,7 +7224,7 @@
     "qualified": false,
     "score": 100,
     "state": null,
-    "total_exposure_aud": 7857100.13,
+    "total_exposure_aud": 8584383.14,
     "website": null
   },
   {
@@ -7255,7 +7589,7 @@
     "display_name": "Australian Taxation Office (Super Guarantee)",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 19,
+    "matter_count": 20,
     "matters": [
       {
         "amount_aud": 121000.0,
@@ -7446,6 +7780,16 @@
         "matter_id": "44b2c8f4261f03eb",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 74381.21,
+        "amount_known": true,
+        "debtor_company": "Nordik Living Pty Ltd",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "316180d2f16912c6",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "australian taxation office super guarantee",
@@ -7457,7 +7801,7 @@
     "qualified": false,
     "score": 100,
     "state": null,
-    "total_exposure_aud": 763342.28,
+    "total_exposure_aud": 837723.49,
     "website": null
   },
   {
@@ -7658,6 +8002,65 @@
     "contact_title": null,
     "debtor_industries": [
       "Building/Construction",
+      "Hospitality"
+    ],
+    "display_name": "ALLIED RETAIL FINANCE PTY LTD",
+    "disqualified_reason": "Secured lender or financier - exposure is not trade credit",
+    "exposure_known": true,
+    "matter_count": 3,
+    "matters": [
+      {
+        "amount_aud": 50000.0,
+        "amount_known": true,
+        "debtor_company": "Sarward Investments Pty Ltd",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "3b2bff4df6ffcef5",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 101662.03,
+        "amount_known": true,
+        "debtor_company": "ONSPEC CONSTRUCTION PTY LTD",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "44b2c8f4261f03eb",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 25824.59,
+        "amount_known": true,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "allied retail finance",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 100,
+    "state": null,
+    "total_exposure_aud": 177486.62,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Building/Construction",
       "Professional Services",
       "Retail/Wholesale",
       "Unknown"
@@ -7665,7 +8068,7 @@
     "display_name": "NATIONAL AUSTRALIA BANK LIMITED",
     "disqualified_reason": "Secured lender or financier - exposure is not trade credit",
     "exposure_known": true,
-    "matter_count": 7,
+    "matter_count": 8,
     "matters": [
       {
         "amount_aud": 0.0,
@@ -7734,6 +8137,16 @@
         "debtor_industry": "Building/Construction",
         "debtor_state": null,
         "matter_id": "44b2c8f4261f03eb",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
         "source": "worrells",
         "source_document": "Initial Advice"
       }
@@ -8016,7 +8429,7 @@
     "display_name": "iCare Workers Insurance",
     "disqualified_reason": "Insurer or broker - competitor / not a prospect",
     "exposure_known": true,
-    "matter_count": 12,
+    "matter_count": 13,
     "matters": [
       {
         "amount_aud": 0.0,
@@ -8137,6 +8550,16 @@
         "matter_id": "40531f134bd422da",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "icare workers insurance",
@@ -8167,7 +8590,7 @@
     "display_name": "Workcover Queensland",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 5,
+    "matter_count": 6,
     "matters": [
       {
         "amount_aud": 0.0,
@@ -8218,6 +8641,16 @@
         "matter_id": "3c51ba9003b69321",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 37991.81,
+        "amount_known": true,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "workcover queensland",
@@ -8229,7 +8662,7 @@
     "qualified": false,
     "score": 100,
     "state": null,
-    "total_exposure_aud": 40946.35,
+    "total_exposure_aud": 78938.16,
     "website": null
   },
   {
@@ -8249,7 +8682,7 @@
     "display_name": "Revenue NSW",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 9,
+    "matter_count": 10,
     "matters": [
       {
         "amount_aud": 20945.0,
@@ -8338,6 +8771,16 @@
         "debtor_industry": "Professional Services",
         "debtor_state": null,
         "matter_id": "40531f134bd422da",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
         "source": "worrells",
         "source_document": "Initial Advice"
       }
@@ -8813,6 +9256,66 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Building/Construction",
+      "Hospitality",
+      "Unknown"
+    ],
+    "display_name": "AGL",
+    "disqualified_reason": "Landlord or utility - not a trade receivable",
+    "exposure_known": true,
+    "matter_count": 3,
+    "matters": [
+      {
+        "amount_aud": 1600.0,
+        "amount_known": true,
+        "debtor_company": "TOWM FOOD PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "10f086672361672c",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 601.02,
+        "amount_known": true,
+        "debtor_company": "MULTITUDE PLASTER PTY LTD",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "269805005d868646",
+        "source": "worrells",
+        "source_document": "Initial advice"
+      },
+      {
+        "amount_aud": 2845.47,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "agl",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 87,
+    "state": null,
+    "total_exposure_aud": 5046.49,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Hospitality",
       "Other",
       "Retail/Wholesale"
@@ -9079,55 +9582,6 @@
     "score": 78,
     "state": null,
     "total_exposure_aud": 224847.0,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Building/Construction",
-      "Hospitality"
-    ],
-    "display_name": "ALLIED RETAIL FINANCE PTY LTD",
-    "disqualified_reason": "Secured lender or financier - exposure is not trade credit",
-    "exposure_known": true,
-    "matter_count": 2,
-    "matters": [
-      {
-        "amount_aud": 50000.0,
-        "amount_known": true,
-        "debtor_company": "Sarward Investments Pty Ltd",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "3b2bff4df6ffcef5",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 101662.03,
-        "amount_known": true,
-        "debtor_company": "ONSPEC CONSTRUCTION PTY LTD",
-        "debtor_industry": "Building/Construction",
-        "debtor_state": null,
-        "matter_id": "44b2c8f4261f03eb",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "allied retail finance",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 76,
-    "state": null,
-    "total_exposure_aud": 151662.03,
     "website": null
   },
   {
@@ -9469,6 +9923,55 @@
     "score": 67,
     "state": null,
     "total_exposure_aud": 16101.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Building/Construction",
+      "Unknown"
+    ],
+    "display_name": "Office of State Revenue QLD",
+    "disqualified_reason": "Statutory / government creditor - not a trade supplier",
+    "exposure_known": true,
+    "matter_count": 2,
+    "matters": [
+      {
+        "amount_aud": 14910.46,
+        "amount_known": true,
+        "debtor_company": "Gumnut House Pty Ltd",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "2f660274e263f256",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "Sigley Construction & Roofing Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "0cd8dc91137d2149",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "office of state revenue qld",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 66,
+    "state": null,
+    "total_exposure_aud": 14910.46,
     "website": null
   },
   {
@@ -9962,55 +10465,6 @@
     "score": 58,
     "state": null,
     "total_exposure_aud": 2295.65,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Building/Construction",
-      "Hospitality"
-    ],
-    "display_name": "AGL",
-    "disqualified_reason": "Exposure $2,201 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 2,
-    "matters": [
-      {
-        "amount_aud": 1600.0,
-        "amount_known": true,
-        "debtor_company": "TOWM FOOD PTY LTD",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "10f086672361672c",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 601.02,
-        "amount_known": true,
-        "debtor_company": "MULTITUDE PLASTER PTY LTD",
-        "debtor_industry": "Building/Construction",
-        "debtor_state": null,
-        "matter_id": "269805005d868646",
-        "source": "worrells",
-        "source_document": "Initial advice"
-      }
-    ],
-    "name_key": "agl",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 58,
-    "state": null,
-    "total_exposure_aud": 2201.02,
     "website": null
   },
   {
@@ -11566,6 +12020,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "New Era Cap Australia",
+    "disqualified_reason": "Existing NCI client (NEW ERA CAP AUSTRALIA PTY LTD)",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 28298.3,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "new era cap",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": "NEW ERA CAP AUSTRALIA PTY LTD",
+    "qualified": false,
+    "score": 44,
+    "state": null,
+    "total_exposure_aud": 28298.3,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Boat Sales",
@@ -12430,44 +12922,6 @@
     "score": 41,
     "state": null,
     "total_exposure_aud": 15500.0,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Unknown"
-    ],
-    "display_name": "Office of State Revenue QLD",
-    "disqualified_reason": "Statutory / government creditor - not a trade supplier",
-    "exposure_known": true,
-    "matter_count": 1,
-    "matters": [
-      {
-        "amount_aud": 14910.46,
-        "amount_known": true,
-        "debtor_company": "Gumnut House Pty Ltd",
-        "debtor_industry": "Unknown",
-        "debtor_state": null,
-        "matter_id": "2f660274e263f256",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "office of state revenue qld",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 41,
-    "state": null,
-    "total_exposure_aud": 14910.46,
     "website": null
   },
   {
@@ -13542,6 +13996,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Amer Sports",
+    "disqualified_reason": "Individual, not a business - no receivables ledger to insure",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 6702.57,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "amer sports",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 38,
+    "state": null,
+    "total_exposure_aud": 6702.57,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Glenn Fankhauser",
@@ -13789,6 +14281,44 @@
       }
     ],
     "name_key": "realty media",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 37,
+    "state": null,
+    "total_exposure_aud": 5500.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Noh Legal",
+    "disqualified_reason": "Insolvency / legal / accounting adviser - not a trade supplier",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 5500.0,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "noh legal",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -14140,6 +14670,44 @@
     "score": 36,
     "state": null,
     "total_exposure_aud": 4802.99,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "First Ever",
+    "disqualified_reason": "Exposure $4,800 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 4799.74,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "first ever",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 36,
+    "state": null,
+    "total_exposure_aud": 4799.74,
     "website": null
   },
   {
@@ -16050,6 +16618,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Globe International Limited",
+    "disqualified_reason": "Exposure $3,024 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 3023.88,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "globe international",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 3023.88,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "AB Morison conveyancing",
@@ -17836,6 +18442,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Black Macleod",
+    "disqualified_reason": "Exposure $2,062 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2062.5,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "black macleod",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 33,
+    "state": null,
+    "total_exposure_aud": 2062.5,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "KLM Mini Excavator Hire",
@@ -18434,6 +19078,44 @@
     "score": 32,
     "state": null,
     "total_exposure_aud": 1838.1,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Sinch Message Media",
+    "disqualified_reason": "Exposure $1,838 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1837.86,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "sinch message media",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 32,
+    "state": null,
+    "total_exposure_aud": 1837.86,
     "website": null
   },
   {
@@ -19422,6 +20104,44 @@
     "score": 31,
     "state": null,
     "total_exposure_aud": 1430.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Russell Corporation",
+    "disqualified_reason": "Exposure $1,418 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1418.45,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "russell corporation",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 31,
+    "state": null,
+    "total_exposure_aud": 1418.45,
     "website": null
   },
   {
@@ -23128,6 +23848,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Motum Brands",
+    "disqualified_reason": "Exposure $434 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 434.5,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "motum brands",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 26,
+    "state": null,
+    "total_exposure_aud": 434.5,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Hospitality"
     ],
     "display_name": "Fort Knox",
@@ -25539,6 +26297,44 @@
     "score": 21,
     "state": null,
     "total_exposure_aud": 155.09,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Unknown"
+    ],
+    "display_name": "Beedee Bags",
+    "disqualified_reason": "Exposure $142 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 141.9,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "beedee bags",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 21,
+    "state": null,
+    "total_exposure_aud": 141.9,
     "website": null
   },
   {
