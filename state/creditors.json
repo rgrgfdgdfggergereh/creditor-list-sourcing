@@ -14668,5 +14668,50 @@
     "source_document": "Initial Advice",
     "debtor_industry": "Building/Construction",
     "debtor_state": null
+  },
+  {
+    "name_key": "australian taxation office insolvencies",
+    "creditor_name": "Australian Taxation Office (Insolvencies)",
+    "debtor_company": "Independent Carpet Company Pty Ltd",
+    "matter_id": "24ad7344b74d6e1e",
+    "amount_aud": 5045.0,
+    "amount_known": true,
+    "address": "B6310NSW PO Box 9003 Penrith NSW",
+    "related_party": false,
+    "creditor_type": null,
+    "source": "worrells",
+    "source_document": "Initial Advice",
+    "debtor_industry": "Building/Construction",
+    "debtor_state": null
+  },
+  {
+    "name_key": "de cata family trust",
+    "creditor_name": "De Cata Family Trust",
+    "debtor_company": "Independent Carpet Company Pty Ltd",
+    "matter_id": "24ad7344b74d6e1e",
+    "amount_aud": 20648.0,
+    "amount_known": true,
+    "address": "C/- CP Partners 19 Janefield Drive Bundoora VIC 3083",
+    "related_party": true,
+    "creditor_type": null,
+    "source": "worrells",
+    "source_document": "Initial Advice",
+    "debtor_industry": "Building/Construction",
+    "debtor_state": null
+  },
+  {
+    "name_key": "rla polymers",
+    "creditor_name": "RLA POLYMERS PTY LTD",
+    "debtor_company": "Independent Carpet Company Pty Ltd",
+    "matter_id": "24ad7344b74d6e1e",
+    "amount_aud": 0.0,
+    "amount_known": false,
+    "address": "PO Box 147  Kilsyth VIC 3137",
+    "related_party": false,
+    "creditor_type": null,
+    "source": "worrells",
+    "source_document": "Initial Advice",
+    "debtor_industry": "Building/Construction",
+    "debtor_state": null
   }
 ]
