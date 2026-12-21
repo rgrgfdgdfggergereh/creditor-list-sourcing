@@ -66,6 +66,55 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality",
+      "Unknown"
+    ],
+    "display_name": "Cadell Food Service",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 2,
+    "matters": [
+      {
+        "amount_aud": 17887.53,
+        "amount_known": true,
+        "debtor_company": "D & J West Investments Pty Ltd",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "371ddfdb001601a9",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 10364.33,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "cadell food service",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 69,
+    "state": null,
+    "total_exposure_aud": 28251.86,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Mitchcap Pty Ltd",
@@ -202,6 +251,44 @@
     "score": 63,
     "state": null,
     "total_exposure_aud": 7151.44,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "Company RE Holdings",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1325824.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "re",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 61,
+    "state": null,
+    "total_exposure_aud": 1325824.0,
     "website": null
   },
   {
@@ -2598,44 +2685,6 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
-      "Unknown"
-    ],
-    "display_name": "Cadell Food Service",
-    "disqualified_reason": null,
-    "exposure_known": true,
-    "matter_count": 1,
-    "matters": [
-      {
-        "amount_aud": 17887.53,
-        "amount_known": true,
-        "debtor_company": "D & J West Investments Pty Ltd",
-        "debtor_industry": "Unknown",
-        "debtor_state": null,
-        "matter_id": "371ddfdb001601a9",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "cadell food service",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": true,
-    "score": 42,
-    "state": null,
-    "total_exposure_aud": 17887.53,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "MHC Interior Pty Ltd",
@@ -4080,6 +4129,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "WMS",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 7300.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "wms",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 38,
+    "state": null,
+    "total_exposure_aud": 7300.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Larnec Pty Ltd",
@@ -4308,6 +4395,44 @@
     "score": 38,
     "state": null,
     "total_exposure_aud": 6612.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Better Food Service",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 6480.11,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "better food service",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 38,
+    "state": null,
+    "total_exposure_aud": 6480.11,
     "website": null
   },
   {
@@ -7171,6 +7296,196 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "De Bortoli Wines Pty Limited",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "de bortoli wines",
+    "pipedrive_org_id": 1123,
+    "pipedrive_org_name": "DE BORTOLI WINES PTY LIMITED",
+    "pipedrive_owner": "joonky.nah@nci.com.au",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/1123",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Focus Investment Group",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "focus investment",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Mandoe Media Pty Limited",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "mandoe media",
+    "pipedrive_org_id": 44676,
+    "pipedrive_org_name": "Mandoe Media Pty Limited",
+    "pipedrive_owner": "John Bolwell",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/44676",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Metcash Trading Limited",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "metcash trading",
+    "pipedrive_org_id": 34441,
+    "pipedrive_org_name": "METCASH TRADING LIMITED",
+    "pipedrive_owner": "Prudence Chang",
+    "pipedrive_url": "https://nci.pipedrive.com/organization/34441",
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Vend Pty Limited",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "vend",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction",
       "Hospitality",
       "Manufacturing",
@@ -7183,7 +7498,7 @@
     "display_name": "Australian Taxation Office (Insolvencies)",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 51,
+    "matter_count": 52,
     "matters": [
       {
         "amount_aud": 223694.0,
@@ -7694,6 +8009,16 @@
         "matter_id": "15ade5d6e053158f",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 80000.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "australian taxation office insolvencies",
@@ -7705,7 +8030,7 @@
     "qualified": false,
     "score": 100,
     "state": null,
-    "total_exposure_aud": 14169836.42,
+    "total_exposure_aud": 14249836.42,
     "website": null
   },
   {
@@ -9677,6 +10002,76 @@
     "debtor_industries": [
       "Building/Construction",
       "Hospitality",
+      "Unknown"
+    ],
+    "display_name": "AGL",
+    "disqualified_reason": "Landlord or utility - not a trade receivable",
+    "exposure_known": true,
+    "matter_count": 4,
+    "matters": [
+      {
+        "amount_aud": 1600.0,
+        "amount_known": true,
+        "debtor_company": "TOWM FOOD PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "10f086672361672c",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 601.02,
+        "amount_known": true,
+        "debtor_company": "MULTITUDE PLASTER PTY LTD",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "269805005d868646",
+        "source": "worrells",
+        "source_document": "Initial advice"
+      },
+      {
+        "amount_aud": 2845.47,
+        "amount_known": true,
+        "debtor_company": "BJWPZ PTY LTD",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "324f18699f7bc427",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 400.71,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "agl",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 100,
+    "state": null,
+    "total_exposure_aud": 5447.2,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Building/Construction",
+      "Hospitality",
       "Professional Services",
       "Retail/Wholesale",
       "Unknown"
@@ -9767,6 +10162,74 @@
     "score": 100,
     "state": null,
     "total_exposure_aud": 4454.17,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "SILVER CHEF RENTALS PTY LTD",
+    "disqualified_reason": "Exposure $3,112 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 4,
+    "matters": [
+      {
+        "amount_aud": 3000.0,
+        "amount_known": true,
+        "debtor_company": "Sarward Investments Pty Ltd",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "3b2bff4df6ffcef5",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "CAKETOYOU PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "24b3530077a78599",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 112.5,
+        "amount_known": true,
+        "debtor_company": "Winston Steinburger Pty Ltd",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "05e68209a9645fb1",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "silver chef rentals",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 100,
+    "state": null,
+    "total_exposure_aud": 3112.5,
     "website": null
   },
   {
@@ -9896,66 +10359,6 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
-      "Building/Construction",
-      "Hospitality",
-      "Unknown"
-    ],
-    "display_name": "AGL",
-    "disqualified_reason": "Landlord or utility - not a trade receivable",
-    "exposure_known": true,
-    "matter_count": 3,
-    "matters": [
-      {
-        "amount_aud": 1600.0,
-        "amount_known": true,
-        "debtor_company": "TOWM FOOD PTY LTD",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "10f086672361672c",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 601.02,
-        "amount_known": true,
-        "debtor_company": "MULTITUDE PLASTER PTY LTD",
-        "debtor_industry": "Building/Construction",
-        "debtor_state": null,
-        "matter_id": "269805005d868646",
-        "source": "worrells",
-        "source_document": "Initial advice"
-      },
-      {
-        "amount_aud": 2845.47,
-        "amount_known": true,
-        "debtor_company": "BJWPZ PTY LTD",
-        "debtor_industry": "Unknown",
-        "debtor_state": null,
-        "matter_id": "324f18699f7bc427",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "agl",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 87,
-    "state": null,
-    "total_exposure_aud": 5046.49,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
       "Hospitality",
       "Other",
       "Retail/Wholesale"
@@ -10006,64 +10409,6 @@
     "score": 86,
     "state": null,
     "total_exposure_aud": 4102.9,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Hospitality"
-    ],
-    "display_name": "SILVER CHEF RENTALS PTY LTD",
-    "disqualified_reason": "Exposure $3,112 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 3,
-    "matters": [
-      {
-        "amount_aud": 3000.0,
-        "amount_known": true,
-        "debtor_company": "Sarward Investments Pty Ltd",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "3b2bff4df6ffcef5",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 0.0,
-        "amount_known": false,
-        "debtor_company": "CAKETOYOU PTY LTD",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "24b3530077a78599",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 112.5,
-        "amount_known": true,
-        "debtor_company": "Winston Steinburger Pty Ltd",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "05e68209a9645fb1",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "silver chef rentals",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 84,
-    "state": null,
-    "total_exposure_aud": 3112.5,
     "website": null
   },
   {
@@ -10368,6 +10713,55 @@
     "score": 69,
     "state": null,
     "total_exposure_aud": 29906.24,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Building/Construction",
+      "Retail/Wholesale"
+    ],
+    "display_name": "ATO",
+    "disqualified_reason": "Statutory / government creditor - not a trade supplier",
+    "exposure_known": true,
+    "matter_count": 2,
+    "matters": [
+      {
+        "amount_aud": 25000.0,
+        "amount_known": true,
+        "debtor_company": "Global Commercial Kitchen Equipment Pty Ltd",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "1475d1fd536fd808",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 730.22,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "ato",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 69,
+    "state": null,
+    "total_exposure_aud": 25730.22,
     "website": null
   },
   {
@@ -11009,6 +11403,55 @@
     "score": 59,
     "state": null,
     "total_exposure_aud": 2640.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality",
+      "Unknown"
+    ],
+    "display_name": "Accredited Distributors Pty Ltd",
+    "disqualified_reason": "Exposure $2,583 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 2,
+    "matters": [
+      {
+        "amount_aud": 2470.67,
+        "amount_known": true,
+        "debtor_company": "D & J West Investments Pty Ltd",
+        "debtor_industry": "Unknown",
+        "debtor_state": null,
+        "matter_id": "371ddfdb001601a9",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 112.45,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "accredited distributors",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 59,
+    "state": null,
+    "total_exposure_aud": 2583.12,
     "website": null
   },
   {
@@ -11947,6 +12390,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Lightspeed Capital",
+    "disqualified_reason": "Secured lender or financier - exposure is not trade credit",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 90000.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "lightspeed capital",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 49,
+    "state": null,
+    "total_exposure_aud": 90000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Unknown"
     ],
     "display_name": "Gallagher Bassett Services Workers Compensation VIC P/L",
@@ -12841,44 +13322,6 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
-      "Building/Construction"
-    ],
-    "display_name": "ATO",
-    "disqualified_reason": "Statutory / government creditor - not a trade supplier",
-    "exposure_known": true,
-    "matter_count": 1,
-    "matters": [
-      {
-        "amount_aud": 25000.0,
-        "amount_known": true,
-        "debtor_company": "Global Commercial Kitchen Equipment Pty Ltd",
-        "debtor_industry": "Building/Construction",
-        "debtor_state": null,
-        "matter_id": "1475d1fd536fd808",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "ato",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 43,
-    "state": null,
-    "total_exposure_aud": 25000.0,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
       "Unknown"
     ],
     "display_name": "Frank Advisory",
@@ -12983,6 +13426,44 @@
     "score": 43,
     "state": null,
     "total_exposure_aud": 24000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Flo Energy",
+    "disqualified_reason": "Landlord or utility - not a trade receivable",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 23812.06,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "flo energy",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 43,
+    "state": null,
+    "total_exposure_aud": 23812.06,
     "website": null
   },
   {
@@ -14893,6 +15374,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Brad Smith",
+    "disqualified_reason": "Individual, not a business - no receivables ledger to insure",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 5769.32,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "brad smith",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 37,
+    "state": null,
+    "total_exposure_aud": 5769.32,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Ajay Kumar",
@@ -15140,6 +15659,82 @@
       }
     ],
     "name_key": "todd stanley",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 36,
+    "state": null,
+    "total_exposure_aud": 5000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "De Lange",
+    "disqualified_reason": "Individual, not a business - no receivables ledger to insure",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 5000.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "de lange",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 36,
+    "state": null,
+    "total_exposure_aud": 5000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Australian Taxation Office (Super Guarantee) PO Box 3100  Penrith NSW 2740",
+    "disqualified_reason": "Statutory / government creditor - not a trade supplier",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 5000.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "australian taxation office super guarantee po box 3100 penrith nsw 2740",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -16337,6 +16932,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Dipendra Rayamajhi",
+    "disqualified_reason": "Exposure $3,910 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 3910.09,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "dipendra rayamajhi",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 35,
+    "state": null,
+    "total_exposure_aud": 3910.09,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "IMPRO Group Pty Ltd",
@@ -17137,6 +17770,44 @@
     "debtor_industries": [
       "Retail/Wholesale"
     ],
+    "display_name": "Real Group",
+    "disqualified_reason": "Exposure $3,162 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 3162.5,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "real",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 35,
+    "state": null,
+    "total_exposure_aud": 3162.5,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Retail/Wholesale"
+    ],
     "display_name": "Mike Layt",
     "disqualified_reason": "Exposure $3,141 is under the $5,000 minimum",
     "exposure_known": true,
@@ -17631,6 +18302,44 @@
     "debtor_industries": [
       "Hospitality"
     ],
+    "display_name": "Yarra Valley Gas",
+    "disqualified_reason": "Exposure $2,819 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2819.4,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "yarra valley gas",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 2819.4,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
     "display_name": "Theo Panayotou",
     "disqualified_reason": "Exposure $2,813 is under the $5,000 minimum",
     "exposure_known": true,
@@ -17771,6 +18480,44 @@
     "score": 34,
     "state": null,
     "total_exposure_aud": 2710.68,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "REA Group",
+    "disqualified_reason": "Exposure $2,700 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2700.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "rea",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 2700.0,
     "website": null
   },
   {
@@ -18303,44 +19050,6 @@
     "score": 33,
     "state": null,
     "total_exposure_aud": 2478.0,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Unknown"
-    ],
-    "display_name": "Accredited Distributors Pty Ltd",
-    "disqualified_reason": "Exposure $2,471 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 1,
-    "matters": [
-      {
-        "amount_aud": 2470.67,
-        "amount_known": true,
-        "debtor_company": "D & J West Investments Pty Ltd",
-        "debtor_industry": "Unknown",
-        "debtor_state": null,
-        "matter_id": "371ddfdb001601a9",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "accredited distributors",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 33,
-    "state": null,
-    "total_exposure_aud": 2470.67,
     "website": null
   },
   {
@@ -20023,6 +20732,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Michelle Joodt",
+    "disqualified_reason": "Exposure $1,747 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1746.71,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "michelle joodt",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 32,
+    "state": null,
+    "total_exposure_aud": 1746.71,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Keans Free Range Eggs",
@@ -20555,6 +21302,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "REX CRM Software",
+    "disqualified_reason": "Exposure $1,500 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1500.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "rex crm software",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 31,
+    "state": null,
+    "total_exposure_aud": 1500.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Unknown"
     ],
     "display_name": "Landen Financial Services Pty Ltd",
@@ -21001,6 +21786,44 @@
     "score": 31,
     "state": null,
     "total_exposure_aud": 1325.07,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Blue Lion Supplies Pty Ltd",
+    "disqualified_reason": "Exposure $1,325 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1324.76,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "blue lion supplies",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 31,
+    "state": null,
+    "total_exposure_aud": 1324.76,
     "website": null
   },
   {
@@ -21695,6 +22518,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Mountain Monthly",
+    "disqualified_reason": "Exposure $1,112 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1112.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "mountain monthly",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 30,
+    "state": null,
+    "total_exposure_aud": 1112.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Unknown"
     ],
     "display_name": "Instant",
@@ -22113,6 +22974,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Hargreaves Hill",
+    "disqualified_reason": "Exposure $1,045 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1045.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "hargreaves hill",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 30,
+    "state": null,
+    "total_exposure_aud": 1045.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Garry Bennison",
@@ -22293,6 +23192,44 @@
     "score": 29,
     "state": null,
     "total_exposure_aud": 998.9,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Yarra Valley Laundry",
+    "disqualified_reason": "Exposure $956 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 956.27,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "yarra valley laundry",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 29,
+    "state": null,
+    "total_exposure_aud": 956.27,
     "website": null
   },
   {
@@ -23595,6 +24532,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Sedona Estate",
+    "disqualified_reason": "Exposure $649 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 649.08,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "sedona estate",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 28,
+    "state": null,
+    "total_exposure_aud": 649.08,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Travis Brooke",
@@ -23937,6 +24912,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Trojan Oils Pty Ltd",
+    "disqualified_reason": "Exposure $559 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 558.72,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "trojan oils",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 27,
+    "state": null,
+    "total_exposure_aud": 558.72,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "M & J Nolan Pty Ltd ATF Nolan Family Trust",
@@ -24241,6 +25254,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Punt Road Wines",
+    "disqualified_reason": "Exposure $520 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 519.78,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "punt road wines",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 27,
+    "state": null,
+    "total_exposure_aud": 519.78,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Pranay Singh",
@@ -24269,6 +25320,44 @@
     "score": 27,
     "state": null,
     "total_exposure_aud": 517.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Yea Winery, Cidery & Brewery",
+    "disqualified_reason": "Exposure $504 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 504.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "yea winery cidery brewery",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 27,
+    "state": null,
+    "total_exposure_aud": 504.0,
     "website": null
   },
   {
@@ -25013,6 +26102,44 @@
     "debtor_industries": [
       "Retail/Wholesale"
     ],
+    "display_name": "Asure Insurance",
+    "disqualified_reason": "Exposure $388 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 388.47,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "asure insurance",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 25,
+    "state": null,
+    "total_exposure_aud": 388.47,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Retail/Wholesale"
+    ],
     "display_name": "Martin Drought",
     "disqualified_reason": "Exposure $385 is under the $5,000 minimum",
     "exposure_known": true,
@@ -25229,6 +26356,44 @@
     "score": 25,
     "state": null,
     "total_exposure_aud": 346.5,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Angela Wilbourne",
+    "disqualified_reason": "Exposure $346 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 346.09,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "angela wilbourne",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 25,
+    "state": null,
+    "total_exposure_aud": 346.09,
     "website": null
   },
   {
@@ -25922,6 +27087,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "AML Hub",
+    "disqualified_reason": "Exposure $300 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 300.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "aml hub",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 24,
+    "state": null,
+    "total_exposure_aud": 300.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Hospitality"
     ],
     "display_name": "A1 Cleaner Carpets 'n' Homecare",
@@ -25950,6 +27153,44 @@
     "score": 24,
     "state": null,
     "total_exposure_aud": 285.1,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Balgownie Estate",
+    "disqualified_reason": "Exposure $282 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 282.03,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "balgownie estate",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 24,
+    "state": null,
+    "total_exposure_aud": 282.03,
     "website": null
   },
   {
@@ -26530,6 +27771,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Pulse Refrigeration",
+    "disqualified_reason": "Exposure $231 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 231.0,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "pulse refrigeration",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 23,
+    "state": null,
+    "total_exposure_aud": 231.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Gulli Food Distributors",
@@ -26710,6 +27989,44 @@
     "score": 23,
     "state": null,
     "total_exposure_aud": 205.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Telstra",
+    "disqualified_reason": "Exposure $205 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 204.99,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "telstra",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 23,
+    "state": null,
+    "total_exposure_aud": 204.99,
     "website": null
   },
   {
@@ -27556,6 +28873,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Bega Group",
+    "disqualified_reason": "Exposure $101 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 101.4,
+        "amount_known": true,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "bega",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 20,
+    "state": null,
+    "total_exposure_aud": 101.4,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Unknown"
     ],
     "display_name": "Coles Express",
@@ -27613,6 +28968,44 @@
       }
     ],
     "name_key": "airwallex",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 19,
+    "state": null,
+    "total_exposure_aud": 99.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Retail/Wholesale"
+    ],
+    "display_name": "Xero",
+    "disqualified_reason": "Exposure $99 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 99.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "xero",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -30273,6 +31666,44 @@
       }
     ],
     "name_key": "owners corporation ps701435f",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality"
+    ],
+    "display_name": "Agile Energy Pty Ltd",
+    "disqualified_reason": "Landlord or utility - not a trade receivable",
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "DNJ COOPER PTY LTD",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "1d775c8948e241b2",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "agile energy",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
