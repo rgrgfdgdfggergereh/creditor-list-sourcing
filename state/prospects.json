@@ -575,6 +575,64 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Green & Jones Pty Ltd",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 233741.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 33221.56,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 33466.95,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "green jones",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 54,
+    "state": null,
+    "total_exposure_aud": 300429.51,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Dahlsens Building Centres",
@@ -1725,6 +1783,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Matthewswood Pty Ltd",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 44000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "matthewswood",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 46,
+    "state": null,
+    "total_exposure_aud": 44000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "Drake Constructions",
@@ -2095,6 +2191,44 @@
     "score": 44,
     "state": null,
     "total_exposure_aud": 31000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "WildBear",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 30000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "wildbear",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 44,
+    "state": null,
+    "total_exposure_aud": 30000.0,
     "website": null
   },
   {
@@ -2761,6 +2895,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Lucie Swan: loan",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 15000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "lucie swan loan",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 41,
+    "state": null,
+    "total_exposure_aud": 15000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Other"
     ],
     "display_name": "Capify",
@@ -2865,6 +3037,44 @@
     "score": 41,
     "state": null,
     "total_exposure_aud": 14427.95,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Favro Group",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 13696.71,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "favro",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 41,
+    "state": null,
+    "total_exposure_aud": 13696.71,
     "website": null
   },
   {
@@ -3749,6 +3959,82 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Datum",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 9200.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "datum",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 39,
+    "state": null,
+    "total_exposure_aud": 9200.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Lucie Swan: invoices",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 9000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "lucie swan invoices",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 39,
+    "state": null,
+    "total_exposure_aud": 9000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction"
     ],
     "display_name": "NOBLE INSUL & CO Pty Ltd",
@@ -3777,6 +4063,44 @@
     "score": 39,
     "state": null,
     "total_exposure_aud": 8887.11,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Dower Productions Pty Ltd",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 8800.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "dower productions",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 39,
+    "state": null,
+    "total_exposure_aud": 8800.0,
     "website": null
   },
   {
@@ -3929,6 +4253,82 @@
     "score": 39,
     "state": null,
     "total_exposure_aud": 8250.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "GRUVI",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 8000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "gruvi",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 39,
+    "state": null,
+    "total_exposure_aud": 8000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Raylee Camp: loan",
+    "disqualified_reason": null,
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 8000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "raylee camp loan",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 39,
+    "state": null,
+    "total_exposure_aud": 8000.0,
     "website": null
   },
   {
@@ -7486,6 +7886,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Maccs BV (Vista Group)",
+    "disqualified_reason": null,
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "maccs bv vista",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": true,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Building/Construction",
       "Hospitality",
       "Manufacturing",
@@ -8156,13 +8594,14 @@
       "Building/Construction",
       "Motor Vehicle/Transport",
       "Other",
+      "Professional Services",
       "Retail/Wholesale",
       "Unknown"
     ],
     "display_name": "Australian Taxation Office",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 14,
+    "matter_count": 15,
     "matters": [
       {
         "amount_aud": 178000.0,
@@ -8323,6 +8762,16 @@
         "matter_id": "1832e992e71204cd",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 23071.19,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "australian taxation office",
@@ -8334,7 +8783,7 @@
     "qualified": false,
     "score": 100,
     "state": null,
-    "total_exposure_aud": 2269001.76,
+    "total_exposure_aud": 2292072.95,
     "website": null
   },
   {
@@ -9529,13 +9978,14 @@
     "debtor_industries": [
       "Building/Construction",
       "Other",
+      "Professional Services",
       "Retail/Wholesale",
       "Unknown"
     ],
     "display_name": "Workcover Queensland",
     "disqualified_reason": "Statutory / government creditor - not a trade supplier",
     "exposure_known": true,
-    "matter_count": 7,
+    "matter_count": 8,
     "matters": [
       {
         "amount_aud": 0.0,
@@ -9606,6 +10056,16 @@
         "matter_id": "0b7d01fa3037be1b",
         "source": "worrells",
         "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 200.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
       }
     ],
     "name_key": "workcover queensland",
@@ -9617,7 +10077,7 @@
     "qualified": false,
     "score": 100,
     "state": null,
-    "total_exposure_aud": 78938.16,
+    "total_exposure_aud": 79138.16,
     "website": null
   },
   {
@@ -10349,6 +10809,125 @@
     "score": 94,
     "state": null,
     "total_exposure_aud": 31000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services",
+      "Retail/Wholesale"
+    ],
+    "display_name": "Origin Energy",
+    "disqualified_reason": "Landlord or utility - not a trade receivable",
+    "exposure_known": true,
+    "matter_count": 3,
+    "matters": [
+      {
+        "amount_aud": 2041.0,
+        "amount_known": true,
+        "debtor_company": "Cameron Dealerships Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "3c51ba9003b69321",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 1298.22,
+        "amount_known": true,
+        "debtor_company": "ALPEN HOLDINGS PTY LTD",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "358753089e17f94a",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 5133.8,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "origin energy",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 89,
+    "state": null,
+    "total_exposure_aud": 8473.02,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Building/Construction",
+      "Professional Services",
+      "Retail/Wholesale"
+    ],
+    "display_name": "Optus",
+    "disqualified_reason": "Exposure $4,195 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 3,
+    "matters": [
+      {
+        "amount_aud": 1020.44,
+        "amount_known": true,
+        "debtor_company": "HOMEMAKERS S.C PTY LTD",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "113f429740c9fc66",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 2343.96,
+        "amount_known": true,
+        "debtor_company": "MULTITUDE PLASTER PTY LTD",
+        "debtor_industry": "Building/Construction",
+        "debtor_state": null,
+        "matter_id": "269805005d868646",
+        "source": "worrells",
+        "source_document": "Initial advice"
+      },
+      {
+        "amount_aud": 830.25,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "optus",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 86,
+    "state": null,
+    "total_exposure_aud": 4194.65,
     "website": null
   },
   {
@@ -11267,103 +11846,6 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
-      "Building/Construction",
-      "Retail/Wholesale"
-    ],
-    "display_name": "Optus",
-    "disqualified_reason": "Exposure $3,364 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 2,
-    "matters": [
-      {
-        "amount_aud": 1020.44,
-        "amount_known": true,
-        "debtor_company": "HOMEMAKERS S.C PTY LTD",
-        "debtor_industry": "Retail/Wholesale",
-        "debtor_state": null,
-        "matter_id": "113f429740c9fc66",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 2343.96,
-        "amount_known": true,
-        "debtor_company": "MULTITUDE PLASTER PTY LTD",
-        "debtor_industry": "Building/Construction",
-        "debtor_state": null,
-        "matter_id": "269805005d868646",
-        "source": "worrells",
-        "source_document": "Initial advice"
-      }
-    ],
-    "name_key": "optus",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 60,
-    "state": null,
-    "total_exposure_aud": 3364.4,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Retail/Wholesale"
-    ],
-    "display_name": "Origin Energy",
-    "disqualified_reason": "Exposure $3,339 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 2,
-    "matters": [
-      {
-        "amount_aud": 2041.0,
-        "amount_known": true,
-        "debtor_company": "Cameron Dealerships Pty Ltd",
-        "debtor_industry": "Retail/Wholesale",
-        "debtor_state": null,
-        "matter_id": "3c51ba9003b69321",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      },
-      {
-        "amount_aud": 1298.22,
-        "amount_known": true,
-        "debtor_company": "ALPEN HOLDINGS PTY LTD",
-        "debtor_industry": "Retail/Wholesale",
-        "debtor_state": null,
-        "matter_id": "358753089e17f94a",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "origin energy",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 60,
-    "state": null,
-    "total_exposure_aud": 3339.22,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
       "Hospitality",
       "Other"
     ],
@@ -11539,6 +12021,55 @@
     "score": 57,
     "state": null,
     "total_exposure_aud": 1959.55,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Hospitality",
+      "Professional Services"
+    ],
+    "display_name": "Aussie Broadband",
+    "disqualified_reason": "Exposure $1,741 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 2,
+    "matters": [
+      {
+        "amount_aud": 105.0,
+        "amount_known": true,
+        "debtor_company": "Winston Steinburger Pty Ltd",
+        "debtor_industry": "Hospitality",
+        "debtor_state": null,
+        "matter_id": "05e68209a9645fb1",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 1636.01,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "aussie broadband",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 57,
+    "state": null,
+    "total_exposure_aud": 1741.01,
     "website": null
   },
   {
@@ -12456,6 +12987,55 @@
     "score": 49,
     "state": null,
     "total_exposure_aud": 82081.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services",
+      "Retail/Wholesale"
+    ],
+    "display_name": "Xero Australia Pty Ltd",
+    "disqualified_reason": "Exposure $206 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 2,
+    "matters": [
+      {
+        "amount_aud": 99.0,
+        "amount_known": true,
+        "debtor_company": "Company RE Operations Pty Ltd",
+        "debtor_industry": "Retail/Wholesale",
+        "debtor_state": null,
+        "matter_id": "17f58246df2ad62e",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      },
+      {
+        "amount_aud": 107.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "xero",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 48,
+    "state": null,
+    "total_exposure_aud": 206.0,
     "website": null
   },
   {
@@ -15222,6 +15802,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "City of Gold Coast",
+    "disqualified_reason": "Statutory / government creditor - not a trade supplier",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 6600.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "city of gold coast",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 38,
+    "state": null,
+    "total_exposure_aud": 6600.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Matthew Kilborn",
@@ -15440,6 +16058,44 @@
     "score": 37,
     "state": null,
     "total_exposure_aud": 5765.94,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Gild Legal Pty Ltd",
+    "disqualified_reason": "Insolvency / legal / accounting adviser - not a trade supplier",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 5519.25,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "gild legal",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 37,
+    "state": null,
+    "total_exposure_aud": 5519.25,
     "website": null
   },
   {
@@ -17654,6 +18310,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Renan de Freitas Oliveira",
+    "disqualified_reason": "Exposure $3,257 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 3256.74,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "renan de freitas oliveira",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 35,
+    "state": null,
+    "total_exposure_aud": 3256.74,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Unknown"
     ],
     "display_name": "Trinity Anglican College",
@@ -17796,6 +18490,44 @@
     "score": 35,
     "state": null,
     "total_exposure_aud": 3162.5,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Marc Ricov",
+    "disqualified_reason": "Exposure $3,160 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 3160.02,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "marc ricov",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 3160.02,
     "website": null
   },
   {
@@ -18186,6 +18918,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Lisa Rose",
+    "disqualified_reason": "Exposure $3,000 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 3000.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "lisa rose",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 3000.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Bluefin Marine Pty Ltd",
@@ -18214,6 +18984,44 @@
     "score": 34,
     "state": null,
     "total_exposure_aud": 2950.2,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Acoustic Works",
+    "disqualified_reason": "Exposure $2,915 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2915.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "acoustic works",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 2915.0,
     "website": null
   },
   {
@@ -18404,6 +19212,82 @@
     "score": 34,
     "state": null,
     "total_exposure_aud": 2788.24,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Allways Airconditioning",
+    "disqualified_reason": "Exposure $2,775 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2775.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "allways airconditioning",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 2775.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Zone Planning",
+    "disqualified_reason": "Exposure $2,764 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2764.11,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "zone planning",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 34,
+    "state": null,
+    "total_exposure_aud": 2764.11,
     "website": null
   },
   {
@@ -19544,6 +20428,44 @@
     "score": 33,
     "state": null,
     "total_exposure_aud": 2243.33,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "JL Electrical Solutions Qld Pty Ltd",
+    "disqualified_reason": "Exposure $2,226 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 2226.4,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "jl electrical solutions qld",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 33,
+    "state": null,
+    "total_exposure_aud": 2226.4,
     "website": null
   },
   {
@@ -20770,6 +21692,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Numero (Aust) Pty Limited",
+    "disqualified_reason": "Exposure $1,732 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1732.5,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "numero",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 32,
+    "state": null,
+    "total_exposure_aud": 1732.5,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Keans Free Range Eggs",
@@ -21017,6 +21977,44 @@
       }
     ],
     "name_key": "omer painting services",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 32,
+    "state": null,
+    "total_exposure_aud": 1650.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Malik Aziz & Co.",
+    "disqualified_reason": "Exposure $1,650 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1650.0,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "malik aziz",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -21634,6 +22632,44 @@
     "score": 31,
     "state": null,
     "total_exposure_aud": 1418.45,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Signarama",
+    "disqualified_reason": "Exposure $1,404 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 1403.5,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "signarama",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 31,
+    "state": null,
+    "total_exposure_aud": 1403.5,
     "website": null
   },
   {
@@ -27277,6 +28313,44 @@
     "contact_source": null,
     "contact_title": null,
     "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Sinch MessageMedia",
+    "disqualified_reason": "Exposure $279 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 278.88,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "sinch messagemedia",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 24,
+    "state": null,
+    "total_exposure_aud": 278.88,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
       "Retail/Wholesale"
     ],
     "display_name": "Marine Systems Australia",
@@ -27685,6 +28759,44 @@
     "score": 23,
     "state": null,
     "total_exposure_aud": 248.0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Fyrepower Fire Protection",
+    "disqualified_reason": "Exposure $239 is under the $5,000 minimum",
+    "exposure_known": true,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 238.7,
+        "amount_known": true,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "fyrepower fire protection",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 23,
+    "state": null,
+    "total_exposure_aud": 238.7,
     "website": null
   },
   {
@@ -28837,44 +29949,6 @@
     "debtor_industries": [
       "Hospitality"
     ],
-    "display_name": "Aussie Broadband",
-    "disqualified_reason": "Exposure $105 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 1,
-    "matters": [
-      {
-        "amount_aud": 105.0,
-        "amount_known": true,
-        "debtor_company": "Winston Steinburger Pty Ltd",
-        "debtor_industry": "Hospitality",
-        "debtor_state": null,
-        "matter_id": "05e68209a9645fb1",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "aussie broadband",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 20,
-    "state": null,
-    "total_exposure_aud": 105.0,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Hospitality"
-    ],
     "display_name": "Bega Group",
     "disqualified_reason": "Exposure $101 is under the $5,000 minimum",
     "exposure_known": true,
@@ -28968,44 +30042,6 @@
       }
     ],
     "name_key": "airwallex",
-    "pipedrive_org_id": null,
-    "pipedrive_org_name": null,
-    "pipedrive_owner": null,
-    "pipedrive_url": null,
-    "policylist_match": null,
-    "qualified": false,
-    "score": 19,
-    "state": null,
-    "total_exposure_aud": 99.0,
-    "website": null
-  },
-  {
-    "abn": null,
-    "contact_email": null,
-    "contact_name": null,
-    "contact_phone": null,
-    "contact_source": null,
-    "contact_title": null,
-    "debtor_industries": [
-      "Retail/Wholesale"
-    ],
-    "display_name": "Xero",
-    "disqualified_reason": "Exposure $99 is under the $5,000 minimum",
-    "exposure_known": true,
-    "matter_count": 1,
-    "matters": [
-      {
-        "amount_aud": 99.0,
-        "amount_known": true,
-        "debtor_company": "Company RE Operations Pty Ltd",
-        "debtor_industry": "Retail/Wholesale",
-        "debtor_state": null,
-        "matter_id": "17f58246df2ad62e",
-        "source": "worrells",
-        "source_document": "Initial Advice"
-      }
-    ],
-    "name_key": "xero",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
@@ -31704,6 +32740,44 @@
       }
     ],
     "name_key": "agile energy",
+    "pipedrive_org_id": null,
+    "pipedrive_org_name": null,
+    "pipedrive_owner": null,
+    "pipedrive_url": null,
+    "policylist_match": null,
+    "qualified": false,
+    "score": 0,
+    "state": null,
+    "total_exposure_aud": 0,
+    "website": null
+  },
+  {
+    "abn": null,
+    "contact_email": null,
+    "contact_name": null,
+    "contact_phone": null,
+    "contact_source": null,
+    "contact_title": null,
+    "debtor_industries": [
+      "Professional Services"
+    ],
+    "display_name": "Screen Queensland",
+    "disqualified_reason": "Individual, not a business - no receivables ledger to insure",
+    "exposure_known": false,
+    "matter_count": 1,
+    "matters": [
+      {
+        "amount_aud": 0.0,
+        "amount_known": false,
+        "debtor_company": "Chrysaor Pty Ltd",
+        "debtor_industry": "Professional Services",
+        "debtor_state": null,
+        "matter_id": "21f21873c2dc9051",
+        "source": "worrells",
+        "source_document": "Initial Advice"
+      }
+    ],
+    "name_key": "screen queensland",
     "pipedrive_org_id": null,
     "pipedrive_org_name": null,
     "pipedrive_owner": null,
